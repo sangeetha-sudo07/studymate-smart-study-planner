@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="login-left">
+            <div class="brand">
+                <span class="brand-icon">S</span>
+                <h2>StudyMate</h2>
+            </div>
+
+            <div class="welcome-text">
+                <h1>Make Every Study Session Count.</h1>
+                <p>Organize your subjects, manage your tasks,
+                   and achieve your academic goals with StudyMate.</p>
+            </div>
+
+            <div class="illustration">
+                <div class="book">📚</div>
+                <div class="pencil">✏️</div>
+                <div class="star">✦</div>
+            </div>
+
+            <p class="left-footer">Plan Smart. Study Better. Achieve More.</p>
+        </div>
+
+        <div class="login-right">
+
+            <div class="login-box">
+
+                <h1>Welcome Back!</h1>
+                <p class="subtitle">Please enter your details to sign in.</p>
+
+                <form id="loginForm">
+
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                    <label for="password">Password</label>
+                    <div class="password-box">
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                        <button type="button" id="togglePassword">
+                            Show
+                        </button>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember">
+                            <input type="checkbox" id="remember">
+                            Remember me
+                        </label>
+
+                        <a href="#" id="forgotPassword">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">
+                        Sign In
+                    </button>
+
+                    <p class="message" id="message"></p>
+
+                </form>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <p class="register-text">
+                    Don't have an account?
+                    <a href="#" id="showRegister">Create Account</a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
