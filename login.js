@@ -39,8 +39,9 @@ loginForm.addEventListener("submit", async function (event) {
         if (response.ok && data.success) {
             message.style.color = "green";
             message.textContent = "Login successful!";
-
-            window.location.href = "index.html";
+            sessionStorage.setItem("studymateLoggedIn", "true");
+window.location.href = "index.html";
+            
         } else {
             message.style.color = "red";
             message.textContent = data.message || "Invalid login details.";
