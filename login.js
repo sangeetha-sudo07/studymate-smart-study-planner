@@ -39,8 +39,8 @@ loginForm.addEventListener("submit", async function (event) {
         if (response.ok && data.success) {
             message.style.color = "green";
             message.textContent = "Login successful!";
-            sessionStorage.setItem("studymateLoggedIn", "true");
-window.location.href = "index.html";
+           
+            window.location.href = "index.html";
             
         } else {
             message.style.color = "red";
