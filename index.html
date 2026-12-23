@@ -285,4 +285,9 @@
 <div class="toast" id="toast" role="status"></div>
 <script src="app.js"></script>
 </body>
+  <script>
+  if (sessionStorage.getItem("studymateLoggedIn") !== "true") {
+    window.location.replace("login.html");
+  }
+</script>
 </html>
